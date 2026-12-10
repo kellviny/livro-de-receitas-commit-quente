@@ -30,3 +30,4 @@ Bem-vindo ao nosso livro colaborativo de receitas! Aqui reunimos pratos delicios
 - [Caldo Verde](sopas/caldo-verde.md)
 - [Salada Proteica](saladas/salada-proteica.md)
 - [Carne Moída](carnes/carne-moida.md)
+- [Strogonoff de Tanajura](carnes/strogonoff-de-tanajura.md)

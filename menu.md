@@ -31,4 +31,5 @@ Bem-vindo ao nosso livro colaborativo de receitas! Aqui reunimos pratos delicios
 - [Salada Proteica](saladas/salada-proteica.md)
 - [Carne Moída](carnes/carne-moida.md)
 - [Strogonoff de Tanajura](carnes/strogonoff-de-tanajura.md)
+- [Macarrão Alho e Óleo](massas/macarrao-alho-e-oleo.md)
 - [Sopa de Brócolis](sopas/sopa-de-brocolis.md)

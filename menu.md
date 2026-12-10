@@ -30,4 +30,5 @@ Bem-vindo ao nosso livro colaborativo de receitas! Aqui reunimos pratos delicios
 - [Caldo Verde](sopas/caldo-verde.md)
 - [Salada Proteica](saladas/salada-proteica.md)
 - [Carne Moída](carnes/carne-moida.md)
+- [Macarrão Alho e Óleo](massas/macarrao-alho-e-oleo.md)
 - [Sopa de Brócolis](sopas/sopa-de-brocolis.md)
